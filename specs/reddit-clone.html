@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reddit-clone Architecture Blueprint | Miracuves Solutions</title>
+    <meta name="description" content="Technical implementation guide for sovereign creator platforms.">
+    <link rel="canonical" href="https://miracuves-solutions.github.io/turnkey-creator-economy-solutions/specs/reddit-clone.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen py-10 px-4 font-sans">
+    <div class="max-w-3xl mx-auto">
+        <nav class="mb-6 pb-4 border-b border-gray-800 text-sm flex justify-between">
+            <a href="https://miracuves-solutions.github.io/turnkey-creator-economy-solutions/" class="text-blue-400 hover:underline">&larr; Back to Miracuves Solutions Hub</a>
+            <span class="text-gray-500 text-xs font-mono">miracuves-solutions.github.io</span>
+        </nav>
+
+        <header class="mb-8">
+            <span class="text-xs uppercase font-mono tracking-wider text-blue-400 bg-blue-950 px-2.5 py-1 rounded border border-blue-800">product platform</span>
+            <h1 class="text-3xl font-extrabold text-white mt-3 mb-3">reddit-clone Technical Architecture</h1>
+            <p class="text-gray-400 text-sm">Technical implementation guide for sovereign creator platforms.</p>
+        </header>
+
+        <main class="space-y-6">
+            <div class="p-6 rounded-xl bg-gray-900 border border-gray-800">
+                <h2 class="text-lg font-bold text-white mb-2">Institutional System Blueprint</h2>
+                <p class="text-gray-300 text-sm mb-4 leading-relaxed">
+                    This specification outlines the high-concurrency streaming infrastructure, zero-take-rate creator payout mechanics, and private Redis/PostgreSQL clustering for <strong>reddit-clone</strong>. Operating a sovereign deployment eliminates 30% App Store taxes and provides founders with complete enterprise IP ownership.
+                </p>
+                <div class="p-4 bg-gray-950 rounded-lg border border-gray-800 text-xs font-mono text-emerald-400 mb-6">
+                    <code>// PostgreSQL 16 Sovereign Schema Initialization<br>
+                    CREATE TABLE sovereign_creator_ledger (<br>
+                    &nbsp;&nbsp;id UUID PRIMARY KEY DEFAULT gen_random_uuid(),<br>
+                    &nbsp;&nbsp;creator_id UUID NOT NULL,<br>
+                    &nbsp;&nbsp;gross_amount NUMERIC(12,2) NOT NULL,<br>
+                    &nbsp;&nbsp;platform_take_rate NUMERIC(4,2) DEFAULT 0.00,<br>
+                    &nbsp;&nbsp;status VARCHAR(20) DEFAULT 'settled'<br>
+                    );</code>
+                </div>
+                <div class="flex gap-4 items-center">
+                    <a href="https://getfame.online/reddit-clone/" class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-2.5 px-5 rounded-lg text-sm transition shadow-lg shadow-blue-900/30">
+                        Launch Sovereign reddit-clone &rarr;
+                    </a>
+                    <a href="https://getfame.online/pricing/" class="border border-gray-700 hover:border-gray-500 text-gray-300 py-2.5 px-4 rounded-lg text-sm transition">
+                        Enterprise Pricing
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <footer class="mt-12 pt-6 border-t border-gray-800 text-center text-xs text-gray-500">
+            <p>&copy; 2026 Miracuves Solutions &bull; Reference architecture published for <a href="https://getfame.online/" class="text-blue-400 hover:underline">GetFame.online Turnkey Platforms</a></p>
+        </footer>
+    </div>
+</body>
+</html>
